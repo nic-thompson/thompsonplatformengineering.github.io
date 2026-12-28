@@ -8,7 +8,7 @@
 
     <meta
       name="description"
-      content="Distributed systems, telemetry and platform infrastructure consultancy."
+      content="Audit-grade financial automation, PO-to-invoice triage, and resilient platform infrastructure for UK SMEs."
     />
 
     <link
@@ -208,13 +208,13 @@
       }
 
       h1 {
-        font-size: clamp(3.5rem, 7vw, 6.5rem);
+        font-size: clamp(3.2rem, 6.4vw, 5.6rem);
 
-        line-height: 0.98;
+        line-height: 1.02;
 
         margin-bottom: 1.8rem;
 
-        letter-spacing: -0.06em;
+        letter-spacing: -0.055em;
 
         background: linear-gradient(
           90deg,
@@ -237,7 +237,7 @@
 
         margin: 0 auto 2.5rem;
 
-        line-height: 1.9;
+        line-height: 1.85;
       }
 
       .hero-actions {
@@ -280,16 +280,28 @@
           color 0.22s ease;
       }
 
+      .button-primary {
+        background: var(--accent);
+        color: #ffffff;
+        border-color: var(--accent);
+      }
+
+      .button-primary:hover {
+        background: #1d4ed8;
+        color: #ffffff;
+        border-color: #1d4ed8;
+      }
+
       .button:hover {
         transform: translateY(-2px);
 
-        background: rgba(255, 255, 255, 0.95);
-
-        border-color: rgba(37, 99, 235, 0.16);
-
-        color: var(--accent);
-
         box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+      }
+
+      .button:not(.button-primary):hover {
+        background: rgba(255, 255, 255, 0.95);
+        border-color: rgba(37, 99, 235, 0.16);
+        color: var(--accent);
       }
 
       .hero-metrics {
@@ -328,7 +340,7 @@
       }
 
       .metric h3 {
-        font-size: 2.4rem;
+        font-size: 2.2rem;
 
         line-height: 1;
 
@@ -341,6 +353,7 @@
 
       .metric p {
         color: var(--muted);
+        font-size: 0.95rem;
       }
 
       .section {
@@ -364,7 +377,7 @@
       }
 
       .section h2 {
-        font-size: clamp(2.2rem, 4vw, 3.2rem);
+        font-size: clamp(2.1rem, 4vw, 3rem);
 
         letter-spacing: -0.04em;
       }
@@ -405,9 +418,9 @@
       }
 
       .card h3 {
-        margin-bottom: 1rem;
+        margin-bottom: 0.85rem;
 
-        font-size: 1.22rem;
+        font-size: 1.2rem;
 
         letter-spacing: -0.03em;
       }
@@ -509,7 +522,7 @@
         flex-wrap: wrap;
       }
 
-      /* ---- SignalForge platform section ---- */
+      /* ---- Architecture & project sections ---- */
       .sf-lead {
         color: var(--muted);
         font-size: 1.08rem;
@@ -625,7 +638,7 @@
         }
 
         h1 {
-          font-size: 4rem;
+          font-size: 3.6rem;
         }
 
         .hero {
@@ -635,7 +648,7 @@
 
       @media (max-width: 640px) {
         h1 {
-          font-size: 3.1rem;
+          font-size: 2.75rem;
         }
 
         .hero-copy {
@@ -651,8 +664,8 @@
 
   <body>
     <div class="available-banner">
-      Available for contract now &mdash; Outside IR35 &mdash; Senior Backend
-      &amp; Platform Engineering &mdash;
+      Booking £1,500 Paid Discovery Audits for UK SMEs — Financial
+      Automation & Platform Engineering —
       <a href="mailto:hello@thompsonplatformengineering.com">
         hello@thompsonplatformengineering.com
       </a>
@@ -667,7 +680,8 @@
 
         <nav class="nav-links">
           <a href="#services">Services</a>
-          <a href="#platform">Platform</a>
+          <a href="#invoice-triage">Invoice Triage</a>
+          <a href="#platform">SignalForge</a>
           <a href="#stack">Technology</a>
           <a href="#connect">Connect</a>
         </nav>
@@ -678,28 +692,33 @@
       <section class="hero">
         <div class="container hero-inner">
           <div class="eyebrow">
-            OUTSIDE IR35 &bull; REMOTE &bull; UK CONSULTANCY
+            UK CONSULTANCY • FIXED-FEE AUDITS • PRODUCTION SYSTEMS
           </div>
 
           <h1>
-            Distributed Systems.<br />
-            Telemetry.<br />
-            Platform Infrastructure.
+            Audit-grade automation<br />
+            for finance and<br />
+            platform operations.
           </h1>
 
           <p class="hero-copy">
-            THOMPSON PLATFORM ENGINEERING LTD delivers senior backend
-            engineering, telemetry pipelines, AWS serverless infrastructure,
-            observability, and distributed systems consultancy for cloud-native
-            environments.
+            THOMPSON PLATFORM ENGINEERING LTD builds deterministic PO-to-invoice
+            triage pipelines, high-integrity data workflows, and resilient AWS
+            infrastructure for UK SMEs. Engineered with strict
+            <code>Decimal</code> arithmetic, immutable audit logs, and explicit
+            human-in-the-loop controls — never fragile no-code glue.
           </p>
 
           <div class="hero-actions">
             <a
-              class="button"
-              href="mailto:hello@thompsonplatformengineering.com"
+              class="button button-primary"
+              href="mailto:hello@thompsonplatformengineering.com?subject=Discovery%20Audit%20Enquiry"
             >
-              Get in Touch
+              Book a £1,500 Discovery Audit
+            </a>
+
+            <a class="button" href="#invoice-triage">
+              See Invoice Triage
             </a>
 
             <a
@@ -710,18 +729,14 @@
             >
               View GitHub
             </a>
-
-            <a
-              class="button"
-              href="https://www.linkedin.com/in/nicolas-giles-thompson/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
           </div>
 
           <div class="hero-metrics">
+            <div class="metric">
+              <h3>£1,500</h3>
+              <p>Fixed-Fee Discovery Audit</p>
+            </div>
+
             <div class="metric">
               <h3>12+</h3>
               <p>Years Engineering</p>
@@ -733,13 +748,8 @@
             </div>
 
             <div class="metric">
-              <h3>AWS</h3>
-              <p>Serverless Systems</p>
-            </div>
-
-            <div class="metric">
-              <h3>Python</h3>
-              <p>Primary Stack</p>
+              <h3>£10k+</h3>
+              <p>Fixed-Price Production Builds</p>
             </div>
           </div>
         </div>
@@ -749,43 +759,106 @@
         <div class="container">
           <div class="section-header">
             <p class="section-label">CAPABILITIES</p>
-            <h2>Core Consultancy Areas</h2>
+            <h2>Core Consultancy Services</h2>
           </div>
 
           <div class="cards">
             <div class="card">
-              <h3>Backend &amp; Platform Engineering</h3>
-
+              <h3>Paid Discovery Audit (£1,500)</h3>
               <p>
-                Python-first backend services, AWS serverless architectures, API
-                design, and production-grade distributed systems.
+                A time-boxed engineering review of your current invoice, ERP,
+                and reconciliation workflows. Delivered as a written bottleneck
+                map, risk register, and fixed-price build specification before
+                you commit to delivery.
               </p>
             </div>
 
             <div class="card">
-              <h3>Telemetry &amp; Data Pipelines</h3>
-
+              <h3>Financial Ingestion & Triage</h3>
               <p>
-                High-throughput event ingestion, structured telemetry
-                extraction, DynamoDB and S3 storage patterns at scale.
+                Automated two-way and three-way purchase order matching, UK VAT
+                verification (20%, 5%, 0%, exempt), duplicate suppression, and
+                maker-checker exception queues for wholesale, logistics, and
+                finance teams.
               </p>
             </div>
 
             <div class="card">
-              <h3>Observability &amp; Reliability</h3>
-
+              <h3>Backend & Platform Engineering</h3>
               <p>
-                Structured logging, CloudWatch monitoring, alerting across async
-                microservice architectures, and incident response tooling.
+                Python-first backend services, AWS serverless architectures,
+                idempotent event pipelines, and production-grade distributed
+                systems designed for high reliability and clear auditability.
               </p>
             </div>
 
             <div class="card">
-              <h3>Infrastructure &amp; Delivery</h3>
-
+              <h3>Infrastructure & Delivery</h3>
               <p>
-                Terraform, Docker, CI/CD pipelines, deployment automation, and
-                operational reliability engineering.
+                Terraform, Docker, CI/CD pipelines, structured observability,
+                and UK-sovereign cloud deployments built to run cleanly without
+                constant firefighting.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="invoice-triage">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">REFERENCE ARCHITECTURE</p>
+            <h2>PO-to-Invoice Triage</h2>
+            <p class="sf-lead">
+              A deterministic accounts-payable ingestion and exception-handling
+              engine built for UK operational businesses. Every invoice is
+              validated against strict schemas, checked for UK VAT accuracy and
+              price drift, and routed to an immutable audit trail before
+              anything touches your ledger.
+            </p>
+          </div>
+
+          <div class="sf-pipeline">
+            <div class="sf-stage">Ingest</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Schema Validation</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">UK VAT Check</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">PO Matching</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Exception Queue</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Audit Log</div>
+          </div>
+
+          <div class="cards" style="margin-top: 2.4rem;">
+            <div class="card">
+              <h3>Exact Decimal arithmetic</h3>
+              <p>
+                All line-item totals, discounts, and UK VAT calculations use
+                strict <code>Decimal</code> precision — avoiding the
+                floating-point rounding drift that breaks financial
+                reconciliations.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3>Exception-first routing</h3>
+              <p>
+                Missing POs, duplicate invoice numbers, price drift, and VAT
+                mismatches are isolated automatically into a structured
+                human-in-the-loop review queue rather than silently posting bad
+                data.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3>Immutable audit trail</h3>
+              <p>
+                Every state transition, rule evaluation, and reviewer override
+                is appended to a permanent audit log so finance teams can
+                reconstruct exactly why an invoice was approved or held.
               </p>
             </div>
           </div>
@@ -796,12 +869,12 @@
         <div class="container">
           <div class="section-header">
             <p class="section-label">SELECTED WORK</p>
-            <h2>SignalForge &mdash; A Telemetry Intelligence Platform</h2>
+            <h2>SignalForge — A Telemetry Intelligence Platform</h2>
             <p class="sf-lead">
               A production-shaped analytics, detection and replay control plane
               for a retail device fleet, built end to end across five
               repositories. It is engineered around a single hard requirement
-              &mdash; deterministic replay &mdash; so an archived event stream
+              — deterministic replay — so an archived event stream
               can be reprocessed through the same code to regenerate every
               derived output, byte for byte.
             </p>
@@ -809,17 +882,17 @@
 
           <div class="sf-pipeline">
             <div class="sf-stage">Ingest</div>
-            <span class="sf-arrow">&rarr;</span>
+            <span class="sf-arrow">→</span>
             <div class="sf-stage">Detect</div>
-            <span class="sf-arrow">&rarr;</span>
+            <span class="sf-arrow">→</span>
             <div class="sf-stage">Features</div>
-            <span class="sf-arrow">&rarr;</span>
+            <span class="sf-arrow">→</span>
             <div class="sf-stage">Datasets</div>
-            <span class="sf-arrow">&rarr;</span>
+            <span class="sf-arrow">→</span>
             <div class="sf-stage">Alerts</div>
-            <span class="sf-arrow">&rarr;</span>
+            <span class="sf-arrow">→</span>
             <div class="sf-stage">Dashboards</div>
-            <span class="sf-arrow">&rarr;</span>
+            <span class="sf-arrow">→</span>
             <div class="sf-stage">Replay</div>
           </div>
 
@@ -834,7 +907,7 @@
             </div>
 
             <div class="card">
-              <h3>Detection &amp; alerting</h3>
+              <h3>Detection & alerting</h3>
               <p>
                 Device-offline, store-outage and threshold-anomaly detectors
                 feeding severity-aware alert routing, with replay-stable
@@ -843,7 +916,7 @@
             </div>
 
             <div class="card">
-              <h3>Datasets &amp; dashboards</h3>
+              <h3>Datasets & dashboards</h3>
               <p>
                 Partitioned S3/Parquet datasets with schema-per-file evolution,
                 and DynamoDB-backed materialised projections for sub-5-second
@@ -890,7 +963,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>signal-forge</span> &middot; analytics control plane
+              <span>signal-forge</span> · analytics control plane
             </a>
 
             <a
@@ -899,7 +972,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>event-schema-contracts</span> &middot; schema authority
+              <span>event-schema-contracts</span> · schema authority
             </a>
 
             <a
@@ -908,7 +981,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>telemetry-parser</span> &middot; ingestion
+              <span>telemetry-parser</span> · ingestion
             </a>
 
             <a
@@ -917,7 +990,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>structured-logging-python</span> &middot; observability
+              <span>structured-logging-python</span> · observability
             </a>
 
             <a
@@ -926,7 +999,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>aws-event-pipeline-infra</span> &middot; Terraform infra
+              <span>aws-event-pipeline-infra</span> · Terraform infra
             </a>
           </div>
         </div>
@@ -951,6 +1024,7 @@
             <div class="tech-pill">Docker</div>
             <div class="tech-pill">FastAPI</div>
             <div class="tech-pill">PostgreSQL</div>
+            <div class="tech-pill">SQLite (WAL)</div>
             <div class="tech-pill">Event-Driven Architecture</div>
           </div>
         </div>
@@ -999,12 +1073,13 @@
     <footer>
       <div class="container footer-inner">
         <div>
-          &copy; 2026 THOMPSON PLATFORM ENGINEERING LTD &mdash; Company No.
+          © 2026 THOMPSON PLATFORM ENGINEERING LTD — Company No.
           17165500
         </div>
 
         <div>
-          Distributed Systems &bull; Telemetry &bull; Platform Infrastructure
+          Financial Automation • Distributed Systems • Platform
+          Infrastructure
         </div>
       </div>
     </footer>
