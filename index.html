@@ -659,6 +659,16 @@
           width: 100%;
         }
       }
+          .fit-form { display: grid; gap: 1.2rem; max-width: 760px; }
+      .fit-form fieldset { border: 1px solid var(--border); border-radius: 18px;
+        padding: 1.2rem 1.4rem; background: var(--card); }
+      .fit-form legend { font-weight: 600; padding: 0 0.4rem; }
+      .fit-form label { display: inline-flex; align-items: center; gap: 0.4rem;
+        margin: 0.4rem 1.2rem 0.2rem 0; cursor: pointer; }
+      .fit-form .button { justify-self: start; cursor: pointer; font: inherit;
+        font-weight: 600; }
+      .fit-result textarea { width: 100%; max-width: 760px; min-height: 11rem;
+        margin-top: 0.6rem; padding: 0.8rem; font: inherit; }
     </style>
   </head>
 
@@ -683,6 +693,7 @@
           <a href="#invoice-triage">Invoice Triage</a>
           <a href="#platform">SignalForge</a>
           
+          <a href="#fit">Check your fit</a>
           <a href="#connect">Connect</a>
         </nav>
       </div>
@@ -900,6 +911,63 @@
         </div>
       </section>
 
+      <section class="section" id="fit">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">FOUR QUESTIONS</p>
+            <h2>Check your fit</h2>
+            <p class="sf-lead">
+              Your answers go into an email for you to read and send. Nothing
+              is sent or stored by this page.
+            </p>
+          </div>
+
+          <form class="fit-form" id="fit-form">
+            <fieldset>
+              <legend>How many supplier invoices do you handle a month?</legend>
+              <label><input type="radio" name="Supplier invoices a month" value="Under 100" required /> Under 100</label>
+              <label><input type="radio" name="Supplier invoices a month" value="100 to 500" required /> 100 to 500</label>
+              <label><input type="radio" name="Supplier invoices a month" value="500 to 2,000" required /> 500 to 2,000</label>
+              <label><input type="radio" name="Supplier invoices a month" value="Over 2,000" required /> Over 2,000</label>
+            </fieldset>
+            <fieldset>
+              <legend>Which accounting or ERP system do you use?</legend>
+              <label><input type="radio" name="Accounting or ERP system" value="Xero" required /> Xero</label>
+              <label><input type="radio" name="Accounting or ERP system" value="QuickBooks" required /> QuickBooks</label>
+              <label><input type="radio" name="Accounting or ERP system" value="Sage" required /> Sage</label>
+              <label><input type="radio" name="Accounting or ERP system" value="Something else" required /> Something else</label>
+            </fieldset>
+            <fieldset>
+              <legend>Do you raise purchase orders?</legend>
+              <label><input type="radio" name="Purchase orders" value="For most purchases" required /> For most purchases</label>
+              <label><input type="radio" name="Purchase orders" value="For some" required /> For some</label>
+              <label><input type="radio" name="Purchase orders" value="No" required /> No</label>
+            </fieldset>
+            <fieldset>
+              <legend>What goes wrong most often?</legend>
+              <label><input type="radio" name="Biggest problem" value="Price differences" required /> Price differences</label>
+              <label><input type="radio" name="Biggest problem" value="Duplicates" required /> Duplicates</label>
+              <label><input type="radio" name="Biggest problem" value="VAT errors" required /> VAT errors</label>
+              <label><input type="radio" name="Biggest problem" value="Slow approvals" required /> Slow approvals</label>
+              <label><input type="radio" name="Biggest problem" value="Something else" required /> Something else</label>
+            </fieldset>
+            <button class="button button-primary" type="submit">Create my email</button>
+          </form>
+
+          <div class="fit-result" id="fit-result" hidden aria-live="polite">
+            <p class="sf-lead">
+              Your email app should open. If it does not, copy this text and
+              send it to hello@thompsonplatformengineering.co.uk.
+            </p>
+            <textarea id="fit-text" readonly aria-label="Your enquiry"></textarea>
+          </div>
+
+          <noscript>
+            <p>Email hello@thompsonplatformengineering.co.uk to get started.</p>
+          </noscript>
+        </div>
+      </section>
+
       <section class="section" id="connect">
         <div class="container">
           <div class="section-header">
@@ -952,5 +1020,20 @@
         </div>
       </div>
     </footer>
+  <script>
+      document.getElementById('fit-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        const answers = [...new FormData(event.target)]
+          .map(([question, answer]) => `${question}: ${answer}`)
+          .join('\n');
+        const body = `Hello,\n\nI would like to talk about our supplier invoices.\n\n${answers}\n`;
+        document.getElementById('fit-text').value = body;
+        document.getElementById('fit-result').hidden = false;
+        window.location.href =
+          'mailto:hello@thompsonplatformengineering.co.uk?subject=' +
+          encodeURIComponent('Fit check enquiry') +
+          '&body=' + encodeURIComponent(body);
+      });
+    </script>
   </body>
 </html>
