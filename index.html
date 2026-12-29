@@ -666,8 +666,8 @@
     <div class="available-banner">
       Booking £1,500 Paid Discovery Audits for UK SMEs — Financial
       Automation & Platform Engineering —
-      <a href="mailto:hello@thompsonplatformengineering.com">
-        hello@thompsonplatformengineering.com
+      <a href="mailto:hello@thompsonplatformengineering.co.uk">
+        hello@thompsonplatformengineering.co.uk
       </a>
     </div>
 
@@ -702,8 +702,7 @@
           </h1>
 
           <p class="hero-copy">
-            THOMPSON PLATFORM ENGINEERING LTD builds deterministic PO-to-invoice
-            triage pipelines, high-integrity data workflows, and resilient AWS
+            THOMPSON PLATFORM ENGINEERING LTD builds deterministic PO-to-invoice triage, high-integrity data workflows, and resilient AWS
             infrastructure for UK SMEs. Engineered with strict
             <code>Decimal</code> arithmetic, immutable audit logs, and explicit
             human-in-the-loop controls — never fragile no-code glue.
@@ -712,7 +711,7 @@
           <div class="hero-actions">
             <a
               class="button button-primary"
-              href="mailto:hello@thompsonplatformengineering.com?subject=Discovery%20Audit%20Enquiry"
+              href="mailto:hello@thompsonplatformengineering.co.uk?subject=Discovery%20Audit%20Enquiry"
             >
               Book a £1,500 Discovery Audit
             </a>
@@ -738,13 +737,13 @@
             </div>
 
             <div class="metric">
-              <h3>12+</h3>
-              <p>Years Engineering</p>
+              <h3>900+</h3>
+              <p>Automated Tests on Invoice Triage</p>
             </div>
 
             <div class="metric">
-              <h3>10M+</h3>
-              <p>Events Per Day</p>
+              <h3>2-person</h3>
+              <p>Approval of Exceptions</p>
             </div>
 
             <div class="metric">
@@ -776,8 +775,7 @@
             <div class="card">
               <h3>Financial Ingestion & Triage</h3>
               <p>
-                Automated two-way and three-way purchase order matching, UK VAT
-                verification (20%, 5%, 0%, exempt), duplicate suppression, and
+                Purchase order matching, UK VAT verification (20%, 5%, 0%, exempt), duplicate suppression, and
                 maker-checker exception queues for wholesale, logistics, and
                 finance teams.
               </p>
@@ -796,7 +794,7 @@
               <h3>Infrastructure & Delivery</h3>
               <p>
                 Terraform, Docker, CI/CD pipelines, structured observability,
-                and UK-sovereign cloud deployments built to run cleanly without
+                and UK-region cloud deployments built to run cleanly without
                 constant firefighting.
               </p>
             </div>
@@ -807,14 +805,10 @@
       <section class="section" id="invoice-triage">
         <div class="container">
           <div class="section-header">
-            <p class="section-label">REFERENCE ARCHITECTURE</p>
+            <p class="section-label">OUR INVOICE ENGINE</p>
             <h2>PO-to-Invoice Triage</h2>
             <p class="sf-lead">
-              A deterministic accounts-payable ingestion and exception-handling
-              engine built for UK operational businesses. Every invoice is
-              validated against strict schemas, checked for UK VAT accuracy and
-              price drift, and routed to an immutable audit trail before
-              anything touches your ledger.
+              A working accounts-payable exception engine for UK operational businesses. Structured invoice data is validated, checked for UK VAT accuracy and matched to purchase orders before anything reaches the ledger. Document capture and connections to your systems are built for each client.
             </p>
           </div>
 
@@ -836,7 +830,7 @@
             <div class="card">
               <h3>Exact Decimal arithmetic</h3>
               <p>
-                All line-item totals, discounts, and UK VAT calculations use
+                All line-item totals and UK VAT calculations use
                 strict <code>Decimal</code> precision — avoiding the
                 floating-point rounding drift that breaks financial
                 reconciliations.
@@ -846,19 +840,14 @@
             <div class="card">
               <h3>Exception-first routing</h3>
               <p>
-                Missing POs, duplicate invoice numbers, price drift, and VAT
-                mismatches are isolated automatically into a structured
-                human-in-the-loop review queue rather than silently posting bad
-                data.
+                Missing purchase orders, possible duplicates, price drift and VAT mismatches go to a review queue with a plain reason. Approval needs a second person, never the one who submitted it.
               </p>
             </div>
 
             <div class="card">
               <h3>Immutable audit trail</h3>
               <p>
-                Every state transition, rule evaluation, and reviewer override
-                is appended to a permanent audit log so finance teams can
-                reconstruct exactly why an invoice was approved or held.
+                Every state change and reviewer override is added to a hash-chained audit log, so tampering with history can be detected and finance teams can see why an invoice was approved or held.
               </p>
             </div>
           </div>
@@ -869,90 +858,35 @@
         <div class="container">
           <div class="section-header">
             <p class="section-label">SELECTED WORK</p>
-            <h2>SignalForge — A Telemetry Intelligence Platform</h2>
+            <h2>SignalForge: Telemetry Analytics and Replay</h2>
             <p class="sf-lead">
-              A production-shaped analytics, detection and replay control plane
-              for a retail device fleet, built end to end across five
-              repositories. It is engineered around a single hard requirement
-              — deterministic replay — so an archived event stream
-              can be reprocessed through the same code to regenerate every
-              derived output, byte for byte.
+              A Python and AWS codebase for turning device telemetry into
+              detections, alerts and datasets. It is designed around replay:
+              archived events can be run again through the same code and
+              checked against the original results.
             </p>
           </div>
 
-          <div class="sf-pipeline">
-            <div class="sf-stage">Ingest</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Detect</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Features</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Datasets</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Alerts</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Dashboards</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Replay</div>
-          </div>
-
-          <div class="cards" style="margin-top: 2.4rem;">
+          <div class="cards">
             <div class="card">
-              <h3>Event-time streaming core</h3>
+              <h3>Event-time processing</h3>
+              <p>Watermark-driven windowing with handling for late events.</p>
+            </div>
+
+            <div class="card">
+              <h3>Detection and alerting</h3>
               <p>
-                Watermark-driven windowing with epoch-aligned boundaries and
-                late-event repair, built function-shaped so the same pipeline
-                runs in streaming, batch, and replay without modification.
+                Offline, outage and threshold detectors with stable identifiers,
+                and replay kept apart from live alerting.
               </p>
             </div>
 
             <div class="card">
-              <h3>Detection & alerting</h3>
+              <h3>Versioned event contracts</h3>
               <p>
-                Device-offline, store-outage and threshold-anomaly detectors
-                feeding severity-aware alert routing, with replay-stable
-                identity so a re-run never re-pages live on-call.
+                Shared schemas and structured logging, so each component agrees
+                on what an event means.
               </p>
-            </div>
-
-            <div class="card">
-              <h3>Datasets & dashboards</h3>
-              <p>
-                Partitioned S3/Parquet datasets with schema-per-file evolution,
-                and DynamoDB-backed materialised projections for sub-5-second
-                dashboard freshness.
-              </p>
-            </div>
-
-            <div class="card">
-              <h3>Deterministic replay</h3>
-              <p>
-                A replay driver that reprocesses an archived stream through
-                replay-isolated sinks, proven by an integration test asserting
-                byte-identical output across the whole control plane.
-              </p>
-            </div>
-          </div>
-
-          <div class="sf-metrics">
-            <div class="sf-metric">
-              <h3>7 / 7</h3>
-              <p>Phases delivered to v1.0.0, each tagged and reviewed</p>
-            </div>
-
-            <div class="sf-metric">
-              <h3>384</h3>
-              <p>Tests; mypy --strict and ruff clean throughout</p>
-            </div>
-
-            <div class="sf-metric">
-              <h3>50k / 8k</h3>
-              <p>Devices and stores in the platform's design brief</p>
-            </div>
-
-            <div class="sf-metric">
-              <h3>2 yr</h3>
-              <p>Retention horizon; sub-5s dashboard freshness target</p>
             </div>
           </div>
 
@@ -963,43 +897,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>signal-forge</span> · analytics control plane
-            </a>
-
-            <a
-              class="sf-repo"
-              href="https://github.com/nic-thompson/event-schema-contracts"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>event-schema-contracts</span> · schema authority
-            </a>
-
-            <a
-              class="sf-repo"
-              href="https://github.com/nic-thompson/telemetry-parser"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>telemetry-parser</span> · ingestion
-            </a>
-
-            <a
-              class="sf-repo"
-              href="https://github.com/nic-thompson/structured-logging-python"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>structured-logging-python</span> · observability
-            </a>
-
-            <a
-              class="sf-repo"
-              href="https://github.com/nic-thompson/aws-event-pipeline-infra"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>aws-event-pipeline-infra</span> · Terraform infra
+              <span>signal-forge</span> · source and tests
             </a>
           </div>
         </div>
@@ -1040,10 +938,10 @@
           <div class="contact-grid">
             <a
               class="contact-card"
-              href="mailto:hello@thompsonplatformengineering.com"
+              href="mailto:hello@thompsonplatformengineering.co.uk"
             >
               <h3>Email</h3>
-              <p>hello@thompsonplatformengineering.com</p>
+              <p>hello@thompsonplatformengineering.co.uk</p>
             </a>
 
             <a
