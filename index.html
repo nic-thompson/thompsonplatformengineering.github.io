@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>THOMPSON PLATFORM ENGINEERING</title>
+    <title>Thompson Platform Engineering</title>
 
     <meta
       name="description"
-      content="Audit-grade financial automation, PO-to-invoice triage, and resilient platform infrastructure for UK SMEs."
+      content="Software and cloud engineering: data platforms, connected device fleets and financial automation."
     />
 
     <link
@@ -669,18 +669,19 @@
         font-weight: 600; }
       .fit-result textarea { width: 100%; max-width: 760px; min-height: 11rem;
         margin-top: 0.6rem; padding: 0.8rem; font: inherit; }
+      .hero { padding: 5rem 0 2rem; }
+      .section { padding: 3.5rem 0; }
+      h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); }
+      .hero-copy { margin-bottom: 0; }
+      .card .status { margin-top: 0.9rem; font-size: 0.85rem;
+        font-weight: 600; color: var(--accent); }
+      .card-lead { grid-column: 1 / -1; }
+      details summary { cursor: pointer; font-weight: 600;
+        margin: 2rem 0 1.2rem; }
     </style>
   </head>
 
   <body>
-    <div class="available-banner">
-      Booking £1,500 Paid Discovery Audits for UK SMEs — Financial
-      Automation & Platform Engineering —
-      <a href="mailto:hello@thompsonplatformengineering.co.uk">
-        hello@thompsonplatformengineering.co.uk
-      </a>
-    </div>
-
     <header>
       <div class="container nav">
         <div class="brand">
@@ -690,12 +691,8 @@
 
         <nav class="nav-links">
           <a href="#services">Services</a>
-          <a href="#gridpulse">GridPulse</a>
-          <a href="#invoice-triage">Invoice Triage</a>
-          <a href="#platform">SignalForge</a>
-          
-          <a href="#fit">Check your fit</a>
-          <a href="#connect">Connect</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
         </nav>
       </div>
     </header>
@@ -703,282 +700,120 @@
     <main>
       <section class="hero">
         <div class="container hero-inner">
-          <div class="eyebrow">
-            UK CONSULTANCY • FIXED-FEE AUDITS • PRODUCTION SYSTEMS
-          </div>
-
-          <h1>
-            Audit-grade automation<br />
-            for finance and<br />
-            platform operations.
-          </h1>
-
+          <h1>Dependable systems for data, devices and finance</h1>
           <p class="hero-copy">
-            THOMPSON PLATFORM ENGINEERING LTD builds deterministic PO-to-invoice triage, high-integrity data workflows, and resilient AWS
-            infrastructure for UK SMEs. Engineered with strict
-            <code>Decimal</code> arithmetic, immutable audit logs, and explicit
-            human-in-the-loop controls — never fragile no-code glue.
+            Thompson Platform Engineering designs and builds software that
+            runs in the cloud, with clear records of what it did and why.
           </p>
-
-          <div class="hero-actions">
-            <a
-              class="button button-primary"
-              href="mailto:hello@thompsonplatformengineering.co.uk?subject=Discovery%20Audit%20Enquiry"
-            >
-              Book a £1,500 Discovery Audit
-            </a>
-
-            <a class="button" href="#invoice-triage">
-              See Invoice Triage
-            </a>
-
-            <a
-              class="button"
-              href="https://github.com/nic-thompson"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View GitHub
-            </a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <h3>£1,500</h3>
-              <p>Fixed-Fee Discovery Audit</p>
-            </div>
-
-            <div class="metric">
-              <h3>900+</h3>
-              <p>Automated Tests on Invoice Triage</p>
-            </div>
-
-            <div class="metric">
-              <h3>2-person</h3>
-              <p>Approval of Exceptions</p>
-            </div>
-
-            <div class="metric">
-              <h3>£10k+</h3>
-              <p>Fixed-Price Production Builds</p>
-            </div>
-          </div>
         </div>
       </section>
 
       <section class="section" id="services">
         <div class="container">
-          <div class="section-header">
-            <p class="section-label">CAPABILITIES</p>
-            <h2>Core Consultancy Services</h2>
-          </div>
-
+          <div class="section-header"><h2>Services</h2></div>
           <div class="cards">
             <div class="card">
-              <h3>Paid Discovery Audit (£1,500)</h3>
+              <h3>Data platforms</h3>
               <p>
-                It starts with a free 20-minute call. The audit then reviews a sample of your real invoices and how you process them, and gives you a written bottleneck map, risk register, an estimate of what errors are costing, and a build-or-buy recommendation. If a build makes sense, you get a fixed-price specification, and the £1,500 comes off the price.
+                Bringing information from separate sources into one dependable place, so it can be searched, reported on and used for forecasting.
               </p>
             </div>
-
             <div class="card">
-              <h3>Financial Ingestion & Triage</h3>
+              <h3>Connected devices</h3>
               <p>
-                Purchase order matching, UK VAT verification (20%, 5%, 0%, exempt), duplicate suppression, and
-                maker-checker exception queues for wholesale, logistics, and
-                finance teams.
+                Keeping track of equipment in the field: what is online, what it is running and how to update it safely in stages.
               </p>
             </div>
-
             <div class="card">
-              <h3>Backend & Platform Engineering</h3>
+              <h3>Financial automation</h3>
               <p>
-                Built with Python on AWS, using Terraform, with automated tests and CI/CD. Serverless architectures,
-                idempotent event pipelines, and production-grade distributed
-                systems designed for high reliability and clear auditability.
-              </p>
-            </div>
-
-            <div class="card">
-              <h3>Infrastructure & Delivery</h3>
-              <p>
-                Terraform, Docker, CI/CD pipelines, structured observability,
-                and UK-region cloud deployments built to run cleanly without
-                constant firefighting.
+                Checking invoices against purchase orders, holding exceptions for a person to decide and keeping a record of each decision. An initial review has a fixed fee of &pound;1,500.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="gridpulse">
+      <section class="section" id="projects">
         <div class="container">
-          <div class="section-header">
-            <p class="section-label">LEAD PROJECT</p>
-            <h2>GridPulse: Energy Demand Forecasting</h2>
-            <p class="sf-lead">
-              A platform for forecasting household electricity demand from
-              smart-meter readings and weather data, built in Python for AWS.
-              It currently runs on simulated meters and is in active
-              development: the infrastructure and model training pipeline are
-              proven, and serving predictions in AWS is still being completed.
-            </p>
-          </div>
-
-          <div class="sf-pipeline">
-            <div class="sf-stage">Meter and Weather Data</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Ingestion API</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Model Training</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Model Registry</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Prediction API</div>
-          </div>
-
-          <div class="cards" style="margin-top: 2.4rem;">
-            <div class="card">
-              <h3>Data ingestion</h3>
-              <p>
-                Readings are validated at a single entry point, stored in
-                PostgreSQL for immediate use and batched to S3 for analysis.
-              </p>
-            </div>
-
-            <div class="card">
-              <h3>Model lifecycle</h3>
-              <p>
-                Training runs are tracked and models are registered in MLflow,
-                so each model in use can be traced to the run that built it.
-              </p>
-            </div>
-
-            <div class="card">
-              <h3>Infrastructure as code</h3>
-              <p>
-                Kubernetes on AWS EKS, provisioned with Terraform, with
-                container images built and published by GitHub Actions without
-                stored AWS keys.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="invoice-triage">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-label">OUR INVOICE ENGINE</p>
-            <h2>Countersign: PO-to-Invoice Triage</h2>
-            <p class="sf-lead">
-              Countersign is our working accounts-payable exception engine for UK operational businesses. Structured invoice data is validated, checked for UK VAT accuracy and matched to purchase orders before anything reaches the ledger. Document capture and connections to your systems are built for each client.
-            </p>
-          </div>
-
-          <div class="sf-pipeline">
-            <div class="sf-stage">Ingest</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Schema Validation</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">UK VAT Check</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">PO Matching</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Exception Queue</div>
-            <span class="sf-arrow">→</span>
-            <div class="sf-stage">Audit Log</div>
-          </div>
-
-          <div class="cards" style="margin-top: 2.4rem;">
-            <div class="card">
-              <h3>Exact Decimal arithmetic</h3>
-              <p>
-                All line-item totals and UK VAT calculations use
-                strict <code>Decimal</code> precision — avoiding the
-                floating-point rounding drift that breaks financial
-                reconciliations.
-              </p>
-            </div>
-
-            <div class="card">
-              <h3>Exception-first routing</h3>
-              <p>
-                Missing purchase orders, possible duplicates, price drift and VAT mismatches go to a review queue with a plain reason. Approval needs a second person, never the one who submitted it.
-              </p>
-            </div>
-
-            <div class="card">
-              <h3>Immutable audit trail</h3>
-              <p>
-                Every state change and reviewer override is added to a hash-chained audit log, so tampering with history can be detected and finance teams can see why an invoice was approved or held.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="platform">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-label">SELECTED WORK</p>
-            <h2>SignalForge: Telemetry Analytics and Replay</h2>
-            <p class="sf-lead">
-              A Python and AWS codebase for turning device telemetry into
-              detections, alerts and datasets. It is designed around replay:
-              archived events can be run again through the same code and
-              checked against the original results.
-            </p>
-          </div>
-
+          <div class="section-header"><h2>Projects</h2></div>
           <div class="cards">
-            <div class="card">
-              <h3>Event-time processing</h3>
-              <p>Watermark-driven windowing with handling for late events.</p>
-            </div>
-
-            <div class="card">
-              <h3>Detection and alerting</h3>
+            <div class="card card-lead">
+              <h3>GridPulse</h3>
               <p>
-                Offline, outage and threshold detectors with stable identifiers,
-                and replay kept apart from live alerting.
+                Forecasts household electricity demand from meter readings and weather, and keeps a record of how each forecasting model was built.
               </p>
+              <p class="status">In development, using simulated meters</p>
             </div>
-
             <div class="card">
-              <h3>Versioned event contracts</h3>
+              <h3>Muster</h3>
               <p>
-                Shared schemas and structured logging, so each component agrees
-                on what an event means.
+                Manages a fleet of devices across many sites. It registers each one, shows whether it is online and releases updates in stages that stop if too many fail. Each customer's records are kept apart.
               </p>
+              <p class="status">In development, tested with simulated devices</p>
             </div>
-          </div>
-
-          <div class="sf-repos">
-            <a
-              class="sf-repo"
-              href="https://github.com/nic-thompson/signal-forge"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>signal-forge</span> · source and tests
-            </a>
+            <div class="card">
+              <h3>Drill</h3>
+              <p>
+                Imitates a fleet of devices so that updates, lost connections and separation between customers can be tested before real equipment is involved. A test can be repeated exactly.
+              </p>
+              <p class="status">Working, used to test Muster</p>
+            </div>
+            <div class="card">
+              <h3>SignalForge</h3>
+              <p>
+                Turns readings from devices into alerts and reports. Past events can be run through again to check that the same results come out.
+              </p>
+              <p class="status">Working, using test data</p>
+            </div>
+            <div class="card">
+              <h3>Countersign</h3>
+              <p>
+                Checks supplier invoices against purchase orders and VAT rules. Anything doubtful waits for a second person to approve it, and each decision is logged.
+              </p>
+              <p class="status">Working; connections to other systems are built per client</p>
+            </div>
+            <div class="card">
+              <h3>Docket</h3>
+              <p>
+                Holds a legal team's matters, billing and client records in one place, with controlled access for both people and automated tasks.
+              </p>
+              <p class="status">In development, using invented data</p>
+            </div>
+            <div class="card">
+              <h3>Vantage</h3>
+              <p>
+                Brings customer reviews, surveys and support tickets together into one view, without counting the same item twice, and raises an alarm when processing falls behind.
+              </p>
+              <p class="status">In development</p>
+            </div>
+            <div class="card">
+              <h3>Strongroom</h3>
+              <p>
+                A controlled environment for running payment software. Changes are released from a reviewed record, and services can talk only where permitted, over encrypted connections.
+              </p>
+              <p class="status">In development on test systems</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="fit">
+      <section class="section" id="contact">
         <div class="container">
           <div class="section-header">
-            <p class="section-label">FOUR QUESTIONS</p>
-            <h2>Check your fit</h2>
+            <h2>Contact</h2>
+            <p class="sf-lead">
+              <a href="mailto:hello@thompsonplatformengineering.co.uk">hello@thompsonplatformengineering.co.uk</a>
+            </p>
+          </div>
+
+          <details>
+            <summary>Enquiring about invoices? Answer four questions</summary>
             <p class="sf-lead">
               Your answers go into an email for you to read and send. Nothing
               is sent or stored by this page.
             </p>
-          </div>
-
-          <form class="fit-form" id="fit-form">
+            <form class="fit-form" id="fit-form">
             <fieldset>
               <legend>How many supplier invoices do you handle a month?</legend>
               <label><input type="radio" name="Supplier invoices a month" value="Under 100" required /> Under 100</label>
@@ -1021,45 +856,7 @@
           <noscript>
             <p>Email hello@thompsonplatformengineering.co.uk to get started.</p>
           </noscript>
-        </div>
-      </section>
-
-      <section class="section" id="connect">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-label">CONTACT</p>
-            <h2>Connect</h2>
-          </div>
-
-          <div class="contact-grid">
-            <a
-              class="contact-card"
-              href="mailto:hello@thompsonplatformengineering.co.uk"
-            >
-              <h3>Email</h3>
-              <p>hello@thompsonplatformengineering.co.uk</p>
-            </a>
-
-            <a
-              class="contact-card"
-              href="https://github.com/nic-thompson"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <h3>GitHub</h3>
-              <p>github.com/nic-thompson</p>
-            </a>
-
-            <a
-              class="contact-card"
-              href="https://www.linkedin.com/in/nicolas-giles-thompson/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <h3>LinkedIn</h3>
-              <p>linkedin.com/in/nicolas-giles-thompson</p>
-            </a>
-          </div>
+          </details>
         </div>
       </section>
     </main>
@@ -1067,16 +864,11 @@
     <footer>
       <div class="container footer-inner">
         <div>
-          © 2026 THOMPSON PLATFORM ENGINEERING LTD — Registered in England and Wales, Company No. 17165500
-        </div>
-
-        <div>
-          Financial Automation • Distributed Systems • Platform
-          Infrastructure
+          &copy; 2026 THOMPSON PLATFORM ENGINEERING LTD &mdash; Registered in England and Wales, Company No. 17165500
         </div>
       </div>
     </footer>
-  <script>
+    <script>
       document.getElementById('fit-form').addEventListener('submit', (event) => {
         event.preventDefault();
         const answers = [...new FormData(event.target)]
