@@ -659,16 +659,6 @@
           width: 100%;
         }
       }
-          .fit-form { display: grid; gap: 1.2rem; max-width: 760px; }
-      .fit-form fieldset { border: 1px solid var(--border); border-radius: 18px;
-        padding: 1.2rem 1.4rem; background: var(--card); }
-      .fit-form legend { font-weight: 600; padding: 0 0.4rem; }
-      .fit-form label { display: inline-flex; align-items: center; gap: 0.4rem;
-        margin: 0.4rem 1.2rem 0.2rem 0; cursor: pointer; }
-      .fit-form .button { justify-self: start; cursor: pointer; font: inherit;
-        font-weight: 600; }
-      .fit-result textarea { width: 100%; max-width: 760px; min-height: 11rem;
-        margin-top: 0.6rem; padding: 0.8rem; font: inherit; }
       .hero { padding: 5rem 0 2rem; }
       .section { padding: 3.5rem 0; }
       h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); }
@@ -678,6 +668,31 @@
       .card-lead { grid-column: 1 / -1; }
       details summary { cursor: pointer; font-weight: 600;
         margin: 2rem 0 1.2rem; }
+      .chat-open { position: fixed; right: 1rem; bottom: 1rem; z-index: 60;
+        border: 0; cursor: pointer; }
+      .chat { position: fixed; right: 1rem; bottom: 1rem; z-index: 70;
+        width: min(360px, calc(100vw - 2rem)); max-height: min(560px, 80vh);
+        display: flex; flex-direction: column; background: #fff;
+        color: var(--text); border: 1px solid var(--border);
+        border-radius: 18px; box-shadow: 0 18px 50px rgba(15, 23, 42, 0.22); }
+      .chat[hidden], .chat-open[hidden] { display: none; }
+      .chat-head { display: flex; justify-content: space-between; gap: 1rem;
+        align-items: center; padding: 0.8rem 1rem;
+        border-bottom: 1px solid var(--border); font-weight: 700; }
+      .chat button.plain { background: none; border: 0; cursor: pointer;
+        color: var(--muted); font: inherit; }
+      .chat-body { overflow-y: auto; padding: 1rem; }
+      .chat-body p { margin: 0 0 0.7rem; padding: 0.55rem 0.8rem;
+        border-radius: 12px; background: #f1f5f9; font-size: 0.95rem; }
+      .chat-body p.me { margin-left: 2.5rem; background: #dbeafe; }
+      .chat-choices { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+      .chat-choices button, .chat-choices a { border: 1px solid var(--accent);
+        background: #fff; color: var(--accent); border-radius: 999px;
+        padding: 0.4rem 0.8rem; font: inherit; font-size: 0.9rem;
+        cursor: pointer; text-decoration: none; }
+      .chat-body textarea { width: 100%; min-height: 8rem; margin-top: 0.7rem;
+        font: inherit; font-size: 0.85rem; }
+      footer { padding-bottom: 5rem; }
     </style>
   </head>
 
@@ -807,56 +822,6 @@
             </p>
           </div>
 
-          <details>
-            <summary>Enquiring about invoices? Answer four questions</summary>
-            <p class="sf-lead">
-              Your answers go into an email for you to read and send. Nothing
-              is sent or stored by this page.
-            </p>
-            <form class="fit-form" id="fit-form">
-            <fieldset>
-              <legend>How many supplier invoices do you handle a month?</legend>
-              <label><input type="radio" name="Supplier invoices a month" value="Under 100" required /> Under 100</label>
-              <label><input type="radio" name="Supplier invoices a month" value="100 to 500" required /> 100 to 500</label>
-              <label><input type="radio" name="Supplier invoices a month" value="500 to 2,000" required /> 500 to 2,000</label>
-              <label><input type="radio" name="Supplier invoices a month" value="Over 2,000" required /> Over 2,000</label>
-            </fieldset>
-            <fieldset>
-              <legend>Which accounting or ERP system do you use?</legend>
-              <label><input type="radio" name="Accounting or ERP system" value="Xero" required /> Xero</label>
-              <label><input type="radio" name="Accounting or ERP system" value="QuickBooks" required /> QuickBooks</label>
-              <label><input type="radio" name="Accounting or ERP system" value="Sage" required /> Sage</label>
-              <label><input type="radio" name="Accounting or ERP system" value="Something else" required /> Something else</label>
-            </fieldset>
-            <fieldset>
-              <legend>Do you raise purchase orders?</legend>
-              <label><input type="radio" name="Purchase orders" value="For most purchases" required /> For most purchases</label>
-              <label><input type="radio" name="Purchase orders" value="For some" required /> For some</label>
-              <label><input type="radio" name="Purchase orders" value="No" required /> No</label>
-            </fieldset>
-            <fieldset>
-              <legend>What goes wrong most often?</legend>
-              <label><input type="radio" name="Biggest problem" value="Price differences" required /> Price differences</label>
-              <label><input type="radio" name="Biggest problem" value="Duplicates" required /> Duplicates</label>
-              <label><input type="radio" name="Biggest problem" value="VAT errors" required /> VAT errors</label>
-              <label><input type="radio" name="Biggest problem" value="Slow approvals" required /> Slow approvals</label>
-              <label><input type="radio" name="Biggest problem" value="Something else" required /> Something else</label>
-            </fieldset>
-            <button class="button button-primary" type="submit">Create my email</button>
-          </form>
-
-          <div class="fit-result" id="fit-result" hidden aria-live="polite">
-            <p class="sf-lead">
-              Your email app should open. If it does not, copy this text and
-              send it to hello@thompsonplatformengineering.co.uk.
-            </p>
-            <textarea id="fit-text" readonly aria-label="Your enquiry"></textarea>
-          </div>
-
-          <noscript>
-            <p>Email hello@thompsonplatformengineering.co.uk to get started.</p>
-          </noscript>
-          </details>
         </div>
       </section>
     </main>
@@ -868,20 +833,120 @@
         </div>
       </div>
     </footer>
+    <button class="button button-primary chat-open" id="chat-open" type="button"
+      aria-expanded="false" aria-controls="chat" hidden>Ask a question</button>
+    <div class="chat" id="chat" role="dialog" aria-label="Enquiry chat" hidden>
+      <div class="chat-head">
+        <span>Enquiry chat</span>
+        <span>
+          <button class="plain" type="button" id="chat-restart">Start again</button>
+          <button class="plain" type="button" id="chat-close">Close</button>
+        </span>
+      </div>
+      <div class="chat-body" id="chat-body" aria-live="polite"></div>
+    </div>
     <script>
-      document.getElementById('fit-form').addEventListener('submit', (event) => {
-        event.preventDefault();
-        const answers = [...new FormData(event.target)]
-          .map(([question, answer]) => `${question}: ${answer}`)
-          .join('\n');
-        const body = `Hello,\n\nI would like to talk about our supplier invoices.\n\n${answers}\n`;
-        document.getElementById('fit-text').value = body;
-        document.getElementById('fit-result').hidden = false;
-        window.location.href =
-          'mailto:hello@thompsonplatformengineering.co.uk?subject=' +
-          encodeURIComponent('Fit check enquiry') +
-          '&body=' + encodeURIComponent(body);
-      });
+      (() => {
+        const address = 'hello@thompsonplatformengineering.co.uk';
+        const topics = {
+          'Supplier invoices': [
+            ['How many supplier invoices do you handle a month?',
+              ['Under 100', '100 to 500', '500 to 2,000', 'Over 2,000']],
+            ['Which accounting system do you use?',
+              ['Xero', 'QuickBooks', 'Sage', 'Something else']],
+            ['Do you raise purchase orders?',
+              ['For most purchases', 'For some', 'No']],
+            ['What goes wrong most often?',
+              ['Price differences', 'Duplicates', 'VAT errors',
+                'Slow approvals', 'Something else']],
+          ],
+          'Data and reporting': [
+            ['What do you need the information for?',
+              ['Reports', 'Searching', 'Forecasting', 'Something else']],
+            ['Where is it kept now?',
+              ['Spreadsheets', 'Several systems', 'One database', 'Not sure']],
+          ],
+          'Connected devices': [
+            ['How many devices do you look after?',
+              ['Under 100', '100 to 1,000', 'Over 1,000', 'Not sure']],
+            ['What is hardest at present?',
+              ['Knowing what is online', 'Updating them safely',
+                'Something else']],
+          ],
+          'Something else': [],
+        };
+        const el = (id) => document.getElementById(id);
+        const log = el('chat-body'), panel = el('chat'), opener = el('chat-open');
+
+        const add = (tag, text, parent = log) => {
+          const node = document.createElement(tag);
+          node.textContent = text;
+          parent.appendChild(node);
+          return node;
+        };
+        const ask = (question, choices, then) => {
+          add('p', question);
+          const row = add('div', '');
+          row.className = 'chat-choices';
+          choices.forEach((choice) => {
+            const button = add('button', choice, row);
+            button.type = 'button';
+            button.addEventListener('click', () => {
+              row.remove();
+              add('p', choice).className = 'me';
+              then(choice);
+              log.scrollTop = log.scrollHeight;
+              log.querySelector('.chat-choices:last-of-type > *')?.focus();
+            });
+          });
+        };
+        const finish = (topic, answers) => {
+          const body = 'Hello,\n\nI would like to ask about: ' + topic +
+            '.\n\n' + answers.map((line) => line + '\n').join('');
+          add('p', 'Thank you. Open the email below, add anything else and ' +
+            'send it. Nothing has been sent or stored by this page.');
+          const row = add('div', '');
+          row.className = 'chat-choices';
+          const link = add('a', 'Open my email', row);
+          link.href = 'mailto:' + address + '?subject=' +
+            encodeURIComponent('Website enquiry: ' + topic) +
+            '&body=' + encodeURIComponent(body);
+          add('p', 'If nothing opens, copy this text and send it to ' + address + '.');
+          const box = add('textarea', '');
+          box.value = body;
+          box.readOnly = true;
+          box.setAttribute('aria-label', 'Your enquiry');
+        };
+        const step = (topic, index, answers) => {
+          const next = topics[topic][index];
+          if (!next) return finish(topic, answers);
+          ask(next[0], next[1], (answer) =>
+            step(topic, index + 1, [...answers, next[0] + ' ' + answer]));
+        };
+        const start = () => {
+          log.textContent = '';
+          add('p', 'Hello. These are set questions, not a live person. ' +
+            'Your answers become an email that you send yourself.');
+          ask('What is your enquiry about?', Object.keys(topics),
+            (topic) => step(topic, 0, []));
+        };
+        const show = (open) => {
+          panel.hidden = !open;
+          opener.hidden = open;
+          opener.setAttribute('aria-expanded', String(open));
+          if (open) log.querySelector('.chat-choices > *')?.focus();
+          else opener.focus();
+        };
+
+        opener.addEventListener('click', () => show(true));
+        el('chat-close').addEventListener('click', () => show(false));
+        el('chat-restart').addEventListener('click', start);
+        panel.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') show(false);
+        });
+        start();
+        opener.hidden = false;
+      })();
     </script>
   </body>
 </html>
