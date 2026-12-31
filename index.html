@@ -690,6 +690,7 @@
 
         <nav class="nav-links">
           <a href="#services">Services</a>
+          <a href="#gridpulse">GridPulse</a>
           <a href="#invoice-triage">Invoice Triage</a>
           <a href="#platform">SignalForge</a>
           
@@ -804,6 +805,61 @@
                 Terraform, Docker, CI/CD pipelines, structured observability,
                 and UK-region cloud deployments built to run cleanly without
                 constant firefighting.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gridpulse">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">LEAD PROJECT</p>
+            <h2>GridPulse: Energy Demand Forecasting</h2>
+            <p class="sf-lead">
+              A platform for forecasting household electricity demand from
+              smart-meter readings and weather data, built in Python for AWS.
+              It currently runs on simulated meters and is in active
+              development: the infrastructure and model training pipeline are
+              proven, and serving predictions in AWS is still being completed.
+            </p>
+          </div>
+
+          <div class="sf-pipeline">
+            <div class="sf-stage">Meter and Weather Data</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Ingestion API</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Model Training</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Model Registry</div>
+            <span class="sf-arrow">→</span>
+            <div class="sf-stage">Prediction API</div>
+          </div>
+
+          <div class="cards" style="margin-top: 2.4rem;">
+            <div class="card">
+              <h3>Data ingestion</h3>
+              <p>
+                Readings are validated at a single entry point, stored in
+                PostgreSQL for immediate use and batched to S3 for analysis.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3>Model lifecycle</h3>
+              <p>
+                Training runs are tracked and models are registered in MLflow,
+                so each model in use can be traced to the run that built it.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3>Infrastructure as code</h3>
+              <p>
+                Kubernetes on AWS EKS, provisioned with Terraform, with
+                container images built and published by GitHub Actions without
+                stored AWS keys.
               </p>
             </div>
           </div>
